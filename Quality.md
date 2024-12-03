@@ -4,8 +4,6 @@
 
 Everything must be written be using BDD concepts (ubiquitous language).
 
-[Click here](https://github.com/users/p4ndev/projects/3) to check the kanban.
-
 # Feature prefix
 
 _SMTC_- Social Makers Test Cases
