@@ -17,22 +17,4 @@ Materials often seen as waste could become the foundation for extraordinary crea
 - **Promote Sustainability**: Encourage the upcycling of materials to reduce environmental impact.
 - **Support Economic Growth**: Facilitate sales and collaborations that benefit makers financially.
 
-# Roles
-
-## Maker
-Creative individuals or teams sharing real-world products or innovative ideas.
-
-### Responsibilities
-- Publish unique products or ideas.
-- Highlight the sustainable materials used in their creations.
-- Engage with the platform’s audience to grow their brand.
-
-## Guest
-Visitors accessing the catalog of products and ideas.
-
-### Responsibilities
-- Browse the repository for inspiration or purchase.
-- Interact with makers by providing feedback or inquiries.
-- Share sustainable practices and resources with the community.
-
 
