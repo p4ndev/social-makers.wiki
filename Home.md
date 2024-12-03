@@ -18,7 +18,7 @@ There's no place to make this connection available (cultural, social and digital
 
 Makers can share their abilities and its products at the same time, above all helping to decreasing the social impact.
 
-# Profiles
+# Roles
 
 ## Makers
 Anyone who wants to publish any type of real product or idea.
