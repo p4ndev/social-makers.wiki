@@ -1,4 +1,4 @@
-![context](https://github.com/p4ndev/social-makers/raw/develop/docs/platform-v3.0.4.jpg)
+![context](https://raw.githubusercontent.com/p4ndev/social-makers/refs/heads/master/docs/platform-v3.0.4.jpg)
 
 | Subject | Description |
 | - | - |
