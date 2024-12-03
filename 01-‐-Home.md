@@ -1,27 +1,38 @@
 ![context](https://github.com/p4ndev/social-makers/raw/master/docs/scope-v1.0.3.jpg)
 
-# Overview
+# Vision
+Creating a digital platform to connect makers with their audience, fostering creativity, sustainability, and economic empowerment.
 
-1. Online repository of stunning ideas;
-2. Promote maker's product (artesian);
-3. Decrease the social impact by sharing reusable material;
-4. Help makers sell their products
+# Key Factors
+**Inspire Innovation**: Curate a repository of unique and creative ideas.
+**Empower Artisans**: Provide tools to promote and sell handmade or artisanal products.
+**Sustainability Impact**: Reduce waste by encouraging the reuse of materials that might otherwise be discarded.
+**Foster Connections**: Bridge the gap between makers and potential buyers or collaborators.
 
-# Requirement
-Sometimes what is trash for ones, could be reusable for others.
+# Opportunities
+Materials often seen as waste could become the foundation for extraordinary creations. However, there is currently no centralized platform to connect people with these resources or ideas, addressing cultural, social, and environmental needs.
 
-By considering in every single material, makers can create incredible products for different needs.
-
-There's no place to make this connection available (cultural, social and digital).
-
-# Goal
-
-Makers can share their abilities and its products at the same time, above all helping to decreasing the social impact.
+# Goals
+**Showcase Talent**: Enable makers to display their craftsmanship alongside their creations.
+**Promote Sustainability**: Encourage the upcycling of materials to reduce environmental impact.
+**Support Economic Growth**: Facilitate sales and collaborations that benefit makers financially.
 
 # Roles
 
-## Makers
-Anyone who wants to publish any type of real product or idea.
+## Maker
+Creative individuals or teams sharing real-world products or innovative ideas.
+
+### Responsibilities
+- Publish unique products or ideas.
+- Highlight the sustainable materials used in their creations.
+- Engage with the platform’s audience to grow their brand.
 
 ## Guest
-Anyone who access the catalog and interact with.
+Visitors accessing the catalog of products and ideas.
+
+### Responsibilities
+- Browse the repository for inspiration or purchase.
+- Interact with makers by providing feedback or inquiries.
+- Share sustainable practices and resources with the community.
+
+
