@@ -7,7 +7,7 @@
 3. Decrease the social impact by sharing reusable material;
 4. Help makers sell their products
 
-# Obstacle
+# Business Requirement
 
 ## General
 Sometimes what is trash for ones, could be reusable for others.
