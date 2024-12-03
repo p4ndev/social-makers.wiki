@@ -1,4 +1,4 @@
-![Media](https://github.com/p4ndev/social-makers/raw/develop/docs/media-v3.0.2.jpg)
+![Media](https://raw.githubusercontent.com/p4ndev/social-makers/refs/heads/master/docs/media-v3.0.2.jpg)
 
 | Subject | Description |
 | - | - |
